@@ -11,6 +11,8 @@ from functools import wraps
 import enum
 import os
 import shutil
+import wx
+import gui
 import ui
 import api
 import windowUtils
@@ -323,11 +325,26 @@ class SPLUnlabeledControl(NVDAObject):
 # #188 (temporary): store add-on files and data in "stationPlaylist" folder inside the user config folder.
 # Stage 1 (26.12): copy file (preserve path compatibility with 26.07.x); stage 2 (27.01): move file.
 def relocateSPLFile(filename: str) -> None:
-	newSPLFilePath = os.path.join(globalVars.appArgs.configPath, "stationPlaylist", filename)
+	# Do not write anything in secure mode.
+	if globalVars.appArgs.secure:
+		return
+	splFolder = os.path.join(globalVars.appArgs.configPath, "stationPlaylist")
+	newSPLFilePath = os.path.join(splFolder, filename)
 	if os.path.isfile(newSPLFilePath):
 		return
 	legacySPLFilePath = os.path.join(globalVars.appArgs.configPath, filename)
 	try:
-		shutil.copy2(legacySPLFilePath, newSPLFilePath)
+		# The "stationPlaylist" folder may not exist yet, causing copy and save operations to fail.
+		os.makedirs(splFolder, exist_ok=True)
+		if os.path.isfile(legacySPLFilePath):
+			shutil.copy2(legacySPLFilePath, newSPLFilePath)
 	except OSError:
-		pass
+		log.warning(f"SPL: could not relocate {filename}", exc_info=True)
+		wx.CallAfter(
+			gui.messageBox,
+			_(
+				"Could not copy {fileName} to {folder}. Add-on settings stored in this file may not be loaded."
+			).format(fileName=filename, folder=splFolder),
+			_("SPL add-on file copy error"),
+			wx.OK | wx.ICON_ERROR,
+		)
