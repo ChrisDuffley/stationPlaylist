@@ -9,6 +9,7 @@ This page lists the complete changelog for StationPlaylist add-on releases.
 
 ## Version 26.12.1/26.07.14-LTS
 
+* 26.12.1: NVDA will once again read add-on settings, encoder labels, and track comments after these files were relocated to 'stationPlaylist' subfolder of the user configuration folder (regression from 26.12).
 * In local and Remote Studio, resolved a long-standing limitation in SPL Assistant where it was impossible to press layer commands more than once to perform different actions (for example, press F8 twice quickly to view playlist snapshots in a browse mode window).
 
 ## Version 26.12/26.07.13-LTS
