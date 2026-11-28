@@ -342,13 +342,9 @@ def relocateSPLFile(filename: str) -> None:
 		log.warning(f"SPL: could not relocate {filename}", exc_info=True)
 		wx.CallAfter(
 			gui.messageBox,
-			# Translators: Message displayed if an add-on file such as settings data
-			# could not be copied to the "stationPlaylist" folder.
-			# {fileName} is the name of the file, {folder} is the destination folder.
 			_(
 				"Could not copy {fileName} to {folder}. Add-on settings stored in this file may not be loaded."
 			).format(fileName=filename, folder=splFolder),
-			# Translators: Title of the dialog shown if an add-on file could not be copied.
 			_("SPL add-on file copy error"),
 			wx.OK | wx.ICON_ERROR,
 		)
