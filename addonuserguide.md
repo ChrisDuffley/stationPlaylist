@@ -868,7 +868,7 @@ You can assign your own commands to the following commands from Input Gestures d
 
 Q. Does the add-on support speech on demand mode?
 
-Speech on demand mode allows NVDA to speak selected commands such as informational messages while staying silent. The following add-on commands support speech on demand mode:
+Yes. Speech on demand mode allows NVDA to speak selected commands such as informational messages while staying silent. The following add-on commands support speech on demand mode:
 
 * Entering SPL Controller layer
 * Entering SPL Assistant layer
@@ -1048,7 +1048,7 @@ There is a dedicated mailing list for users of NVDA and SPL, which can be found 
 
 Q. Can I test the absolute latest version of the add-on for testing purposes?
 
-Yes (called Studio Add-on Test Drive program). Anyone can test latest version for free. First, subscribe to NVDA SPL list, then look for messages regarding Test Drive builds (sometimes called development snapshots). These development snapshots can be obtained from NV Access add-on store if StationPlaylist add-on update channel (from add-on context menu) is set to "dev" or "any". Some snapshot builds are bleeding-edge code and are unstable at times, so don't use these builds in a production environment.
+Yes, anyone can test latest version for free. First, subscribe to NVDA SPL list, then look for messages regarding Test Drive builds (sometimes called development snapshots). These development snapshots can be obtained from NV Access add-on store if StationPlaylist add-on update channel (from add-on context menu) is set to "dev" or "any". Some snapshot builds are bleeding-edge code and are unstable at times, so don't use these builds in a production environment.
 
 Q. I keep hearing about LTS releases. What are they?
 
@@ -1092,14 +1092,14 @@ Windows 7 and 8.x are out of support from Microsoft from January 2023. You can u
 
 Q. What are update channels?
 
-With the introduction of Test Drive Program (see above), it became possible for you to choose the frequency of updates and where to get updates from. As of 2025, there are three regular and two limited time channels:
+You can choose the source and frequency of ad-on releases (update channels). As of 2026, there are three regular and two limited time channels:
 
 * Canary (or source code level; regular channel): This includes development branches other than the ones below and is meant for add-on developers (currently two).
 * Try builds (limited distribution): sometimes called "offline try builds", meant to troubleshoot issues with one or more broadcasters.
-* Development (formerly Test Drive Slow; regular channel): This designates "main" branch in the source code repository and is used to showcase changes under development, including bleeding-edge changes. Releases from this channel are made available on the NV Access add-on store.
-* Stable (regular channel): Designates stable releases ("stable" branch in the source code repository). This is the default release available on the add-on store.
+* Development (regular channel): This designates "main" branch in the source code repository and is used to showcase changes under development, including bleeding-edge changes. Releases from this channel can be made available on the NV Access add-on store.
+* Stable (regular channel): Designates stable releases. This is the default release available on the add-on store.
 
-In addition, during LTS maintenance, "Longterm" channel becomes active. This is a separate release that receives updates from a separate branch and is unavailable in the add-on store.
+In addition, during LTS maintenance, "Longterm" channel becomes active. This is a separate release that receives updates from a separate branch.
 
 Q. Can I switch between all available update channels?
 
