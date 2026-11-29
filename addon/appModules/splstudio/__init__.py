@@ -1725,7 +1725,8 @@ class AppModule(splappmod.AppModule):
 			return splappmod.AppModule.getScript(self, gesture)
 		script = splappmod.AppModule.getScript(self, gesture)
 		if not script:
-			script = self.script_error
+			# Play error tone and clear SPL Assistant flag and related variables immediately.
+			return splbase.finally_(self.script_error, self.script_finish)
 		if self._layerExpirationTimer and self._layerExpirationTimer.IsRunning():
 			self._lastLayerScript = scriptHandler.getScriptName(script)
 		return splbase.finally_(script, self.delayFinish if hasattr(script, "layerScriptCanRepeat") else self.script_finish)
