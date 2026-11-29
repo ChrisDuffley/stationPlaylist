@@ -444,9 +444,9 @@ T: Cart edit/insert mode.
 U: Studio up time.
 W: Weather and temperature.
 Y: Playlist modification.
-F8: Take playlist snapshots such as track count, longest track and so on.
+F8: Take playlist snapshots such as track count, longest track and so on (press twice to display snapshot information in a browse mode window).
 Shift+F8: Obtain playlist transcripts in a variety of formats.
-F9: Mark current track as start of track time analysis.
+F9: Mark current track as start of track time analysis (press twice to clear track time analysis marker).
 F10: Perform track time analysis.
 F12: Switch to an instant switch profile."""),
 	# Translators: The text of the help command in SPL Assistant layer when JFW layer is active.
@@ -478,9 +478,9 @@ U: Studio up time.
 W: Weather and temperature.
 Y: Playlist modification.
 0: Cart edit/insert mode.
-F8: Take playlist snapshots such as track count, longest track and so on.
+F8: Take playlist snapshots such as track count, longest track and so on (press twice to display snapshot information in a browse mode window).
 Shift+F8: Obtain playlist transcripts in a variety of formats.
-F9: Mark current track as start of track time analysis.
+F9: Mark current track as start of track time analysis (press twice to clear track time analysis marker).
 F10: Perform track time analysis.
 F12: Switch to an instant switch profile."""),
 }
