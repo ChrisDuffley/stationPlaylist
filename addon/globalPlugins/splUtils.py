@@ -2,6 +2,11 @@
 # Copyright 2013-2026 Joseph Lee, released under GPL.
 # Adds a few utility features such as switching focus to the SPL Studio window and some global scripts.
 
+# Python 3.15/NVDA 2027.1 (compatibility with 3.14 and earlier): list lazily importable modules
+__lazy_modules__ = [
+	"appModules.splcommon",  # SPL common services, used when Studio (local and/or Remote) is active
+]
+
 from typing import Any, ClassVar
 import sys
 import globalPluginHandler
