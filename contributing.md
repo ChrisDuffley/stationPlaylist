@@ -59,11 +59,15 @@ To contribute code and pull requests, you must use latest StationPlaylist suite 
 
 StationPlaylist add-on follows NVDA's own coding style (tabs for indentation, camel case, etc.). Although you don't have to, please align closely to NVDA's own coding style.
 
+#### AI use policy
+
+StationPlaylist add-on requires contributions from AI systems to be disclosed, reviewed, and tested by humans (disclosure requires identifying the AI product/model/version used). Unit tests and other tests written by AI can serve to guide contributors but does not replace the need for manual testing while using NVDA. When submiting code changes, AI must NOT be labeled the primary author of code commits (AI can be identified as co-author, however).
+
 #### Pull request process
 
 1. If you want, create a new issue on GitHub proposing specific changes. This is so that more people can discuss changes.
 2. Create an accompanying pull request via GitHub (be sure to fork the add-on source code before doing so). Unless otherwise noted, pull request base branch should be "main" and each pull request must be done from a different branch.
-3. In the pull request comment, describe the pull request, including applicable StationPlaylist release(s).
+3. In the pull request comment, describe the pull request, including applicable StationPlaylist release(s). Disclose use of AI if this is the case.
 4. It can take up to a week for the pull request to be reviewed and a decision made. Depending on the severity of the issue, it can be included in the next maintenance version of the add-on or delayed for the next major release.
 
 ## Additional notes
