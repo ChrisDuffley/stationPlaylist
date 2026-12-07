@@ -23,7 +23,7 @@ addon_info = AddonInfo(
 	# Translators: Long description to be shown for this add-on on add-on information from add-on store
 	addon_description=_("Enhances support for StationPlaylist apps. In addition, adds global commands for the Studio application from everywhere."),
 	# version
-	addon_version="26.07.14",
+	addon_version="26.07.15",
 	# Brief changelog for this version
 	# Translators: what's new content for the add-on version to be shown in the add-on store
 	addon_changelog=_("""* In local and Remote Studio, resolved a long-standing limitation in SPL Assistant where it was impossible to press layer commands more than once to perform different actions (for example, press F8 twice quickly to view playlist snapshots in a browse mode window)."""),
