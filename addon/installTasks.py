@@ -6,12 +6,8 @@
 
 import os
 import shutil
-import globalVars
 
 def onInstall():
-	# #188 (temporary): remove add-on config files form top-level config folder (old location).
-	for configFile in ["splstudio.ini", "splencoders.ini", "spltrackcomments.json"]:
-		os.remove(os.path.join(globalVars.appArgs.configPath, configFile))
 	profiles = os.path.join(os.path.dirname(__file__), "..", "stationPlaylist", "profiles")
 	# Import old profiles.
 	if os.path.exists(profiles):
