@@ -19,8 +19,8 @@ import winUser
 from NVDAObjects import NVDAObject
 from NVDAObjects.IAccessible import sysListView32, getNVDAObjectFromEvent
 from NVDAObjects.behaviors import Dialog
-from .splcommon.breakNoteDialog import breakNoteDialogAllowed, SPLBreakNoteEntryField
 from .splcommon import splconfig, splbase, splcarts, splappmod
+from .splcommon.breakNoteDialog import breakNoteDialogAllowed, SPLBreakNoteEntryField
 from .skipTranslation import translate
 
 addonHandler.initTranslation()
