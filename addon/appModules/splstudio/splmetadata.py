@@ -1,6 +1,6 @@
 # SPL Studio metadata streaming manager
 # An app module and global plugin package for NVDA
-# Copyright 2015-2026 Joseph Lee, released under GPL.
+# Copyright 2015-2027 Joseph Lee, released under GPL.
 # Metadata and encoders management, including connection, announcement and so on.
 # Formerly splmisc module housing miscellaneous services and interfaces (renamed to splmetadata in 2026)
 # Split from config module in 2015.

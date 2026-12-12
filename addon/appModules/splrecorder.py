@@ -1,6 +1,6 @@
 # StationPlaylist Recorder
 # An app module and global plugin package for NVDA
-# Copyright 2026 Joseph Lee, released under GPL.
+# Copyright 2026-2027 Joseph Lee, released under GPL.
 
 # Basic support for StationPlaylist Recorder.
 

@@ -1,5 +1,5 @@
 # Part of stationPlaylist add-on for NVDA
-# Copyright 2026 Marco Steinebach <studio@windyradio.de>, released under GPL.
+# Copyright 2026-2027 Marco Steinebach <studio@windyradio.de>, released under GPL.
 
 # Provides a dialog to easily create command-break notes for studio and creator.
 # Uses breakNotes.json to save the breakNotes itself and

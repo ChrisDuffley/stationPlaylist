@@ -1,6 +1,6 @@
 # SPL Studio carts manager
 # An app module and global plugin package for NVDA
-# Copyright 2015-2026 Joseph Lee, released under GPL.
+# Copyright 2015-2027 Joseph Lee, released under GPL.
 # Base services to support cart explorer in local and Remote Studio.
 # Split from splmisc module in 2025.
 

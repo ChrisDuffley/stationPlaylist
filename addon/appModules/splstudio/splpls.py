@@ -1,6 +1,6 @@
 # SPL Studio playlist analyzer
 # An app module and global plugin package for NVDA
-# Copyright 2026 Joseph Lee, released under GPL.
+# Copyright 2026-2027 Joseph Lee, released under GPL.
 
 # Playlist analyzer utilities and support services.
 # Includes playlist duration, snapshots, time analysis, and transcripts processor.

@@ -1,6 +1,6 @@
 # SPL Studio track finder facility
 # An app module and global plugin package for NVDA
-# Copyright 2026 Joseph Lee, released under GPL.
+# Copyright 2026-2027 Joseph Lee, released under GPL.
 # Base services to find items in playlist viewer.
 # Split from splmisc module in 2026.
 

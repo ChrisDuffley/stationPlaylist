@@ -1,6 +1,6 @@
 # SPL Studio base app module
 # An app module and global plugin package for NVDA
-# Copyright 2026 Joseph Lee, released under GPL.
+# Copyright 2026-2027 Joseph Lee, released under GPL.
 
 # Base blueprint app module for StationPlaylist
 # Provides common app module attributes and methods across SPL suite of apps.
