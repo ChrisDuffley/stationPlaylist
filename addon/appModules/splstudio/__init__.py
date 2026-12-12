@@ -41,10 +41,7 @@ import textInfos
 import tones
 from ..splcommon import splbase, splconsts, splactions, splconfig, splconfui, splcarts, splappmod
 from . import splfind, splmetadata, splpls
-from ..splcommon.breakNoteDialog import (
-	SPLBreakNoteEntryField,
-	breakNoteDialogAllowed,
-)
+from ..splcommon.breakNoteDialog import SPLBreakNoteEntryField, breakNoteDialogAllowed
 import addonHandler
 from ..skipTranslation import translate
 
