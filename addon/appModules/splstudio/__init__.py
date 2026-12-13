@@ -1302,10 +1302,12 @@ class AppModule(splappmod.AppModule):
 				and startObj.role == controlTypes.Role.LIST
 			):
 				startObj = startObj.firstChild if directionForward else startObj.lastChild
+			# #215: treat this as incremental find (present "no next/previous occurrence" message).
 			splfind.trackFinder(
 				splfind.findText,
 				startObj,
-				directionForward=directionForward
+				directionForward=directionForward,
+				shouldUseNotFoundDialog=False
 			)
 
 	@scriptHandler.script(
