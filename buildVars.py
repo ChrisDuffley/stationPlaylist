@@ -27,7 +27,8 @@ addon_info = AddonInfo(
 	# Brief changelog for this version
 	# Translators: what's new content for the add-on version to be shown in the add-on store
 	addon_changelog=_("""* NVDA 2026.3.2 or later is required.
-* Due to SPL add-on data location change, it is mandatory to install add-on 27.01. Once installed, you cannot go back to an earlier version of the add-on. Specifically, add-on files stored on the old location (top-level user configuration folder) are removed."""),
+* Due to SPL add-on data location change, it is mandatory to install add-on 27.01. Once installed, you cannot go back to an earlier version of the add-on. Specifically, add-on files stored on the old location (top-level user configuration folder) are removed.
+* In local and Remote Studio, invoking incrmental track finder (NVDA+F3/NVDA+Shift+F3) will present a message in speech and braille if a track with the search term in its columns is not found."""),
 	# Author(s)
 	addon_author="Christopher Duffley <nvda@chrisduffley.com>, Marco Steinebach <studio@windyradio.de> (formerly Joseph Lee <joseph.lee22590@gmail.com>, originally by Geoff Shang and other contributors)",
 	# URL for the add-on documentation support
