@@ -10,6 +10,7 @@ import gui
 import wx
 import core
 import speech
+import ui
 import addonHandler
 import config
 from NVDAObjects import NVDAObject
@@ -31,7 +32,11 @@ MAX_SEARCH_HISTORY_ENTRIES = 20
 # The below routines are also used in place marker track locator.
 
 def trackFinder(
-	text: str, obj: NVDAObject, directionForward: bool = True, column: list[int] | None = None
+	text: str,
+	obj: NVDAObject,
+	directionForward: bool = True,
+	column: list[int] | None = None,
+	shouldUseNotFoundDialog: bool = True
 ) -> None:
 	global findText
 	# Optimization/alignment with NVDA Core: do nothing if text is empty.
@@ -51,14 +56,19 @@ def trackFinder(
 		# (done via doAction method).
 		track.doAction()
 	else:
-		wx.CallAfter(
-			gui.messageBox,
-			# Translators: Standard dialog message when an item one wishes to search is not found
-			# (copy this from main nvda.po).
-			_('text "%s" not found') % text,
-			translate("0 matches"),
-			wx.OK | wx.ICON_INFORMATION,
-		)
+		# #215: only show "text not found" dialog if this is invoked from the track finder dialog
+		# (mechanics come from NVDA Core).
+		if shouldUseNotFoundDialog:
+			wx.CallAfter(
+				gui.messageBox,
+				# Translators: Standard dialog message when an item one wishes to search is not found
+				# (copy this from main nvda.po).
+				_('text "%s" not found') % text,
+				translate("0 matches"),
+				wx.OK | wx.ICON_INFORMATION,
+			)
+		else:
+			ui.message(translate("No next occurrence" if directionForward else "No previous occurrence"))
 	# Update search history (source: NVDA Core, credit: Leonard de Ruijter)
 	if config.conf["virtualBuffers"]["findHistory"]:
 		foldedText = text.casefold()
