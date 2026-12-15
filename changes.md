@@ -6,7 +6,7 @@ This page lists the complete changelog for StationPlaylist add-on releases.
 
 * NVDA 2026.3.3 or later is required.
 * Due to SPL add-on data location change, it is mandatory to install add-on 27.01. Once installed, you cannot go back to an earlier version of the add-on. Specifically, add-on files stored on the old location (top-level user configuration folder) are removed.
-* In local and Remote Studio, invoking incrmental track finder (NVDA+F3/NVDA+Shift+F3) will present a message in speech and braille if a track with the search term in its columns is not found.
+* In local and Remote Studio, invoking incremental track finder (NVDA+F3/NVDA+Shift+F3) will present a message in speech and braille if a track with the search term in its columns is not found.
 
 ## Version 26.12.1/26.07.14-LTS
 
