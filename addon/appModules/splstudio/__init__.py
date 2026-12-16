@@ -14,6 +14,7 @@
 __lazy_modules__ = [
 	"appModules.splcommon",  # SPL common services
 	"appModules.splstudio",  # Studio app module components
+	"appModules.splcommon.breakNoteDialog",  # Break notes management an user interface
 ]
 
 from typing import Any, NamedTuple, ClassVar
