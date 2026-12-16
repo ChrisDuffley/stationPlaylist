@@ -10,6 +10,11 @@
 # For SPL Studio Controller, focus movement and other utilities,
 # see the global plugin version of this app module.
 
+# Python 3.15/NVDA 2027.1 (compatibility with 3.14 and earlier): list lazily importable modules
+__lazy_modules__ = [
+	"appModules.splstudio",  # Studio app module components
+]
+
 from typing import Any, NamedTuple, ClassVar
 import os
 import time
