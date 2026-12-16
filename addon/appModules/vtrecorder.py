@@ -4,6 +4,11 @@
 
 # Basic support for SPL Voice Track Recorder.
 
+# Python 3.15/NVDA 2027.1 (compatibility with 3.14 and earlier): list lazily importable modules
+__lazy_modules__ = [
+	"appModules.splcommon",  # SPL common services
+]
+
 from dataclasses import dataclass
 import collections.abc
 import appModuleHandler

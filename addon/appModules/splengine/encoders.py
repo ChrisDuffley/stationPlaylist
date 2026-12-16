@@ -2,6 +2,11 @@
 # Copyright 2015-2027 Joseph Lee, released under GPL.
 # Split from main global plugin in 2015, transferred to SPL Engine app module in 2020.
 
+# Python 3.15/NVDA 2027.1 (compatibility with 3.14 and earlier): list lazily importable modules
+__lazy_modules__ = [
+	"appModules.splcommon",  # SPL common services
+]
+
 from typing import override
 import threading
 import time

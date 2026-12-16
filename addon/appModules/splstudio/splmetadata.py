@@ -5,6 +5,11 @@
 # Formerly splmisc module housing miscellaneous services and interfaces (renamed to splmetadata in 2026)
 # Split from config module in 2015.
 
+# Python 3.15/NVDA 2027.1 (compatibility with 3.14 and earlier): list lazily importable modules
+__lazy_modules__ = [
+	"appModules.splcommon",  # SPL common services
+]
+
 import os
 import threading
 import weakref

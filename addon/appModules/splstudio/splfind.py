@@ -4,6 +4,11 @@
 # Base services to find items in playlist viewer.
 # Split from splmisc module in 2026.
 
+# Python 3.15/NVDA 2027.1 (compatibility with 3.14 and earlier): list lazily importable modules
+__lazy_modules__ = [
+	"appModules.splcommon",  # SPL common services
+]
+
 from typing import Any
 import weakref
 import gui
