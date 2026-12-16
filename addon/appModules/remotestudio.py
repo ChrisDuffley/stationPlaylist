@@ -5,6 +5,11 @@
 # Basic support for StationPlaylist Remote Studio.
 # Borrows heavily from Studio as the user interface is quite similar with changes specific to Remote Studio.
 
+# Python 3.15/NVDA 2027.1 (compatibility with 3.14 and earlier): list lazily importable modules
+__lazy_modules__ = [
+	"appModules.splstudio",  # Studio app module components
+]
+
 from typing import Any, override, ClassVar
 import collections.abc
 import time
