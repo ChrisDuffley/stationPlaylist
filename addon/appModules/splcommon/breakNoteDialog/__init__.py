@@ -5,6 +5,11 @@
 # Uses breakNotes.json to save the breakNotes itself and
 # helpTexts.txt for the corresponding help texts.
 
+# Python 3.15/NVDA 2027.1 (compatibility with 3.14 and earlier): list lazily importable modules
+__lazy_modules__ = [
+	"appModules.splcommon.breakNoteDialog",  # Break notes management an user interface
+]
+
 import ctypes
 import gui
 import wx
