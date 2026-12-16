@@ -5,6 +5,11 @@
 # Basic support for StationPlaylist Remote VT Client.
 # Borrows heavily from creator as the user interface is quite similar with changes specific to VT Client.
 
+# Python 3.15/NVDA 2027.1 (compatibility with 3.14 and earlier): list lazily importable modules
+__lazy_modules__ = [
+	"appModules.splcreator",  # Creator app module components
+]
+
 from typing import Any, override, ClassVar
 import addonHandler
 import controlTypes
