@@ -6,6 +6,11 @@
 # For UI surrounding this module, see splconfui module.
 # For the add-on settings specification, see splconfspec module.
 
+# Python 3.15/NVDA 2027.1 (compatibility with 3.14 and earlier): list lazily importable modules
+__lazy_modules__ = [
+	"appModules.splcommon",  # SPL common services
+]
+
 from typing import Any, override, ClassVar
 import os
 import json

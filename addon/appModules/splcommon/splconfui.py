@@ -5,6 +5,11 @@
 # Provides the configuration management UI package for SPL suite app modules.
 # For code which provides foundation for code in this module, see splconfig module.
 
+# Python 3.15/NVDA 2027.1 (compatibility with 3.14 and earlier): list lazily importable modules
+__lazy_modules__ = [
+	"appModules.splcommon",  # SPL common services
+]
+
 import sys
 import threading
 import gui
