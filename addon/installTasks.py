@@ -9,11 +9,12 @@ import shutil
 import globalVars
 
 def onInstall():
-	# #188 (temporary): remove add-on config files form top-level config folder (old location).
+	# #188 (temporary): remove add-on config files from the top-level config folder (old location).
+	# Ruff: no need to check for errors as this is temporary.
 	for configFile in ["splstudio.ini", "splencoders.ini", "spltrackcomments.json"]:
 		try:
 			os.remove(os.path.join(globalVars.appArgs.configPath, configFile))
-		except Exception:
+		except Exception:  # noqa
 			pass
 	profiles = os.path.join(os.path.dirname(__file__), "..", "stationPlaylist", "profiles")
 	# Import old profiles.
