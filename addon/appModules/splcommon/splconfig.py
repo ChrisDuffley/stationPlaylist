@@ -9,6 +9,7 @@
 # Python 3.15/NVDA 2027.1 (compatibility with 3.14 and earlier): list lazily importable modules
 __lazy_modules__ = [
 	"appModules.splcommon",  # SPL common services
+	"appModules.splcommon.breakNoteDialog",  # Break notes management an user interface
 ]
 
 from typing import Any, override, ClassVar
