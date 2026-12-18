@@ -12,22 +12,24 @@ __lazy_modules__ = [
 	"appModules.splcommon",  # SPL common services
 ]
 
-from typing import Any
-import weakref
-import os
+import collections
 import datetime
 import json
-import collections
+import os
+import weakref
+from typing import Any
+
+import addonHandler
 import api
-import gui
-import wx
 import core
 import globalVars
+import gui
 import ui
-import addonHandler
+import wx
 from NVDAObjects import NVDAObject
-from ..splcommon import splactions, splconfig
+
 from ..skipTranslation import translate
+from ..splcommon import splactions, splconfig
 
 addonHandler.initTranslation()
 

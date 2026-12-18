@@ -13,16 +13,18 @@ __lazy_modules__ = [
 import os
 import threading
 import weakref
+
+import addonHandler
 import api
 import globalVars
+import gui
 import nvwave
 import queueHandler
 import speech
 import ui
-import gui
-from gui.nvdaControls import CustomCheckListBox
 import wx
-import addonHandler
+from gui.nvdaControls import CustomCheckListBox
+
 from ..splcommon import splactions, splbase, splconfig, splconfui
 
 addonHandler.initTranslation()

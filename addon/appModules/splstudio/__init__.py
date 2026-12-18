@@ -17,40 +17,42 @@ __lazy_modules__ = [
 	"appModules.splcommon.breakNoteDialog",  # Break notes management an user interface
 ]
 
-from typing import Any, NamedTuple, ClassVar
-import os
-import time
-import threading
 import collections
 import collections.abc
-import controlTypes
+import os
+import threading
+import time
+from typing import Any, ClassVar, NamedTuple
+
+import addonHandler
 import api
-import config
-import globalVars
-import scriptHandler
-import inputCore
-import eventHandler
-import review
-import ui
-import nvwave
-import speech
 import braille
+import config
+import controlTypes
+import eventHandler
+import globalVars
 import gui
-import wx
-import winKernel
-from winBindings.user32 import dll as user32
-from winUser import OBJID_CLIENT
-from logHandler import log
-from NVDAObjects import NVDAObject
-from NVDAObjects.IAccessible import IAccessible, getNVDAObjectFromEvent, sysListView32
-from NVDAObjects.behaviors import Dialog
+import inputCore
+import nvwave
+import review
+import scriptHandler
+import speech
 import textInfos
 import tones
-from ..splcommon import splbase, splconsts, splactions, splconfig, splconfui, splcarts, splappmod
-from . import splfind, splmetadata, splpls
-from ..splcommon.breakNoteDialog import SPLBreakNoteEntryField, breakNoteDialogAllowed
-import addonHandler
+import ui
+import winKernel
+import wx
+from logHandler import log
+from NVDAObjects import NVDAObject
+from NVDAObjects.behaviors import Dialog
+from NVDAObjects.IAccessible import IAccessible, getNVDAObjectFromEvent, sysListView32
+from winBindings.user32 import dll as user32
+from winUser import OBJID_CLIENT
+
 from ..skipTranslation import translate
+from ..splcommon import splactions, splappmod, splbase, splcarts, splconfig, splconfui, splconsts
+from ..splcommon.breakNoteDialog import SPLBreakNoteEntryField, breakNoteDialogAllowed
+from . import splfind, splmetadata, splpls
 
 addonHandler.initTranslation()
 
