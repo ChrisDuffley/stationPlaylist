@@ -6,7 +6,9 @@
 
 import os
 import shutil
+
 import globalVars
+
 
 def onInstall():
 	# #188 (temporary): remove add-on config files from the top-level config folder (old location).
