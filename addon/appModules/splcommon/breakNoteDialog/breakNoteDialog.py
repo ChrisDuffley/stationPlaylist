@@ -12,10 +12,12 @@ __lazy_modules__ = [
 ]
 
 import weakref
+
 import gui
 import ui
 import wx
 
+from .. import splactions
 from .dialogs import (
 	CartDialog,
 	DSPEffectDialog,
@@ -25,14 +27,13 @@ from .dialogs import (
 	HookDialog,
 	NumberDialog,
 	PathDialog,
-	PlayFileDialog,
 	PlayerVolumeDialog,
+	PlayFileDialog,
 	RecordAllDialog,
 	TextDialog,
 )
 from .storage import ELEMENT_VALUES_FILE, BreakNoteStorage
 from .types import NUMBER_PATTERN, bnType
-from .. import splactions
 
 
 class BreakNoteDialog(wx.Dialog):

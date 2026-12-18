@@ -178,6 +178,7 @@ class CartDialog(wx.Dialog):
 		from NVDAObjects.IAccessible import getNVDAObjectFromEvent
 		from winBindings.user32 import dll as user32
 		from winUser import OBJID_CLIENT, getWindowText
+
 		from .. import splcarts
 
 		studioApp = getNVDAObjectFromEvent(

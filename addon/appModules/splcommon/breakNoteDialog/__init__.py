@@ -11,19 +11,20 @@ __lazy_modules__ = [
 ]
 
 import ctypes
-import gui
-import wx
+
 import api
-import winUser
-import NVDAObjects
 import controlTypes
-from scriptHandler import script
+import gui
+import NVDAObjects
 import ui
+import winUser
+import wx
+from scriptHandler import script
 
 from .breakNoteDialog import BreakNoteDialog
 from .storage import (
-	ELEMENTS_FILE,
 	ELEMENT_VALUES_FILE,
+	ELEMENTS_FILE,
 	HELP_TEXTS_FILE,
 	BreakNoteStorage,
 )

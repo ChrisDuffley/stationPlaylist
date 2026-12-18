@@ -17,7 +17,6 @@ import globalVars
 
 from .types import BreakNoteElement, bnType, parseVersion
 
-
 ELEMENTS_FILE = Path(__file__).with_name("breakNotes.json")
 BREAK_NOTE_SETTINGS_DIR = Path(globalVars.appArgs.configPath) / "stationPlaylist"
 ELEMENT_VALUES_FILE = BREAK_NOTE_SETTINGS_DIR / "breakNoteSettings.json"
