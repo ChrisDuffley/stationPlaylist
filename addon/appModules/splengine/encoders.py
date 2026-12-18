@@ -7,30 +7,32 @@ __lazy_modules__ = [
 	"appModules.splcommon",  # SPL common services
 ]
 
-from typing import override
+import itertools
+import os
 import threading
 import time
-import os
 import weakref
-import itertools
 from abc import abstractmethod
+from typing import override
+
+import addonHandler
 import api
 import config
 import configobj
 import globalVars
-import ui
+import gui
+import inputCore
 import keyboardHandler
 import scriptHandler
-import inputCore
-import winKernel
-from NVDAObjects.IAccessible import IAccessible, sysListView32
-from NVDAObjects import NVDAObject
 import tones
-import gui
+import ui
+import winKernel
 import wx
+from NVDAObjects import NVDAObject
+from NVDAObjects.IAccessible import IAccessible, sysListView32
+
 from ..skipTranslation import translate
-from ..splcommon import splbase, splactions
-import addonHandler
+from ..splcommon import splactions, splbase
 
 addonHandler.initTranslation()
 

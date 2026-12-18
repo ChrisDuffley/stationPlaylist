@@ -14,6 +14,7 @@ import appModuleHandler
 import controlTypes
 from NVDAObjects import NVDAObject
 from NVDAObjects.IAccessible import sysListView32
+
 from ..splcommon import splactions
 from . import encoders
 
