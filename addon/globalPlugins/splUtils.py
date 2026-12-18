@@ -7,23 +7,24 @@ __lazy_modules__ = [
 	"appModules.splcommon",  # SPL common services, used when Studio (local and/or Remote) is active
 ]
 
-from typing import Any, ClassVar
 import sys
-import globalPluginHandler
-import api
-import ui
-import braille
-import scriptHandler
-import inputCore
-import globalVars
-import appModuleHandler
-from appModules.splcommon import splbase, splconsts, splconfig, splcarts
-import tones
-import windowUtils
-from NVDAObjects.IAccessible import getNVDAObjectFromEvent
-from winUser import OBJID_CLIENT, getWindowText
+from typing import Any, ClassVar
+
 import addonHandler
+import api
+import appModuleHandler
+import braille
+import globalPluginHandler
+import globalVars
+import inputCore
+import scriptHandler
+import tones
+import ui
+import windowUtils
+from appModules.splcommon import splbase, splcarts, splconfig, splconsts
+from NVDAObjects.IAccessible import getNVDAObjectFromEvent
 from winBindings.user32 import dll as user32
+from winUser import OBJID_CLIENT, getWindowText
 
 addonHandler.initTranslation()
 
