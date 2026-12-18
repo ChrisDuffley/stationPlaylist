@@ -11,12 +11,13 @@ __lazy_modules__ = [
 	"appModules.splcommon",  # SPL common services
 ]
 
-import appModuleHandler
 import addonHandler
-import scriptHandler
+import appModuleHandler
 import inputCore
+import scriptHandler
 import wx
-from . import splconfig, splconfui, splactions
+
+from . import splactions, splconfig, splconfui
 
 addonHandler.initTranslation()
 

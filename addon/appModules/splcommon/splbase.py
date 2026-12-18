@@ -5,22 +5,23 @@
 # Base services for Studio app module and support modules
 # These include Studio API handler, layer commands manager, and base track item class.
 
-from typing import Any
 import ctypes
-from functools import wraps
 import enum
-import ui
+from functools import wraps
+from typing import Any
+
+import addonHandler
 import api
-import windowUtils
-import scriptHandler
-import inputCore
 import globalVars
-from winUser import sendMessage
+import inputCore
+import scriptHandler
+import ui
+import windowUtils
 from logHandler import log
 from NVDAObjects import NVDAObject
 from NVDAObjects.IAccessible import sysListView32
-import addonHandler
 from winBindings.user32 import dll as user32
+from winUser import sendMessage
 
 addonHandler.initTranslation()
 

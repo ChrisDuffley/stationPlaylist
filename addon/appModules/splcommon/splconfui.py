@@ -11,23 +11,24 @@ __lazy_modules__ = [
 	"appModules.splcommon.breakNoteDialog",  # Break notes management an user interface
 ]
 
+import os
 import sys
 import threading
-import gui
-from gui.nvdaControls import CustomCheckListBox
-import os
+
+import addonHandler
 import api
-import wx
-import ui
 import globalVars
+import gui
+import tones
+import ui
+import wx
+from gui.nvdaControls import CustomCheckListBox
 from NVDAObjects.IAccessible import getNVDAObjectFromEvent
 from winBindings.user32 import dll as user32
 from winUser import OBJID_CLIENT
-import tones
-import addonHandler
-from . import splactions, splconfig, splbase
-from . import breakNoteDialog
+
 from ..skipTranslation import translate
+from . import breakNoteDialog, splactions, splbase, splconfig
 
 addonHandler.initTranslation()
 

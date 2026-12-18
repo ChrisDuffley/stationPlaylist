@@ -12,25 +12,26 @@ __lazy_modules__ = [
 	"appModules.splcommon.breakNoteDialog",  # Break notes management an user interface
 ]
 
-from typing import Any, override, ClassVar
-import os
 import json
-from collections import ChainMap
+import os
 import weakref
+from collections import ChainMap
+from typing import Any, ClassVar, override
+
+import addonHandler
 import appModuleHandler
-from configobj import ConfigObj, get_extra_values, ConfigObjError
-from configobj.validate import Validator
 import config
 import globalVars
-import ui
 import gui
+import ui
 import wx
+from configobj import ConfigObj, ConfigObjError, get_extra_values
+from configobj.validate import Validator
 from logHandler import log
-from . import splactions
-from .splconfspec import confspec
-from . import breakNoteDialog
-import addonHandler
+
 from ..skipTranslation import translate
+from . import breakNoteDialog, splactions
+from .splconfspec import confspec
 
 addonHandler.initTranslation()
 

@@ -4,9 +4,10 @@
 # Base services to support cart explorer in local and Remote Studio.
 # Split from splmisc module in 2025.
 
-from typing import Any
 import os
 from _csv import reader  # For cart explorer.
+from typing import Any
+
 from logHandler import log
 
 # Manual definitions of cart keys.

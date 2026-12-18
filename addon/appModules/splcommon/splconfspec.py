@@ -6,6 +6,7 @@
 # Idea borrowed from NVDA Core's configspec module (credit: NV Access).
 
 from io import StringIO
+
 from configobj import ConfigObj
 
 # StationPlaylist add-on settings spec.
