@@ -9,22 +9,24 @@ __lazy_modules__ = [
 	"appModules.splcommon",  # SPL common services
 ]
 
-from dataclasses import dataclass
 import collections.abc
-import appModuleHandler
-from scriptHandler import script
+from dataclasses import dataclass
+
 import api
-import ui
-import eventHandler
-import controlTypes
-import core
-from logHandler import log
-from NVDAObjects import NVDAObject
-from NVDAObjects.IAccessible import IAccessible
+import appModuleHandler
 import braille
 import buildVersion
 import config
+import controlTypes
+import core
+import eventHandler
 import speech
+import ui
+from logHandler import log
+from NVDAObjects import NVDAObject
+from NVDAObjects.IAccessible import IAccessible
+from scriptHandler import script
+
 from .splcommon import splbase
 
 

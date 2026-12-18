@@ -13,16 +13,17 @@ __lazy_modules__ = [
 ]
 
 import addonHandler
-import tones
-import controlTypes
-import scriptHandler
-import inputCore
-import ui
 import api
+import controlTypes
+import inputCore
+import scriptHandler
+import tones
+import ui
 from NVDAObjects import NVDAObject
 from NVDAObjects.IAccessible import sysListView32
-from .splcommon import splconfig, splbase, splcarts, splappmod
+
 from .skipTranslation import translate
+from .splcommon import splappmod, splbase, splcarts, splconfig
 
 addonHandler.initTranslation()
 

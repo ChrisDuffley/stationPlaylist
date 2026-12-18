@@ -10,12 +10,14 @@ __lazy_modules__ = [
 	"appModules.splcreator",  # Creator app module components
 ]
 
-from typing import Any, override, ClassVar
+from typing import Any, ClassVar, override
+
 import addonHandler
 import controlTypes
 from NVDAObjects import NVDAObject
-from NVDAObjects.IAccessible import sysListView32
 from NVDAObjects.behaviors import Dialog
+from NVDAObjects.IAccessible import sysListView32
+
 from . import splcreator
 
 addonHandler.initTranslation()

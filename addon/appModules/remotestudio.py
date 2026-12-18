@@ -11,20 +11,22 @@ __lazy_modules__ = [
 	"appModules.splstudio",  # Studio app module components
 ]
 
-from typing import Any, override, ClassVar
 import collections.abc
-import time
 import threading
-import ui
-import tones
+import time
+from typing import Any, ClassVar, override
+
 import api
 import controlTypes
 import queueHandler
-from winBindings.user32 import dll as user32
+import tones
+import ui
 from logHandler import log
 from NVDAObjects import NVDAObject
+from winBindings.user32 import dll as user32
+
 from . import splstudio
-from .splcommon import splconfig, splbase, splcarts
+from .splcommon import splbase, splcarts, splconfig
 
 
 class RemoteStudioPlaylistViewerItem(splstudio.StudioPlaylistViewerItem):

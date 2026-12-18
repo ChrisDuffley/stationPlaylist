@@ -11,6 +11,7 @@ __lazy_modules__ = [
 
 import appModuleHandler
 from NVDAObjects import NVDAObject
+
 from .splcommon import splbase
 
 

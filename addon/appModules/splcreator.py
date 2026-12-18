@@ -10,24 +10,26 @@ __lazy_modules__ = [
 	"appModules.splcommon.breakNoteDialog",  # Break notes management an user interface
 ]
 
-from typing import Any, ClassVar
 import collections.abc
+from typing import Any, ClassVar
+
 import addonHandler
-import scriptHandler
-import inputCore
-import globalVars
-import ui
-import tones
 import api
 import controlTypes
+import globalVars
+import inputCore
+import scriptHandler
+import tones
+import ui
 import windowUtils
 import winUser
 from NVDAObjects import NVDAObject
-from NVDAObjects.IAccessible import sysListView32, getNVDAObjectFromEvent
 from NVDAObjects.behaviors import Dialog
-from .splcommon import splconfig, splbase, splcarts, splappmod
-from .splcommon.breakNoteDialog import breakNoteDialogAllowed, SPLBreakNoteEntryField
+from NVDAObjects.IAccessible import getNVDAObjectFromEvent, sysListView32
+
 from .skipTranslation import translate
+from .splcommon import splappmod, splbase, splcarts, splconfig
+from .splcommon.breakNoteDialog import SPLBreakNoteEntryField, breakNoteDialogAllowed
 
 addonHandler.initTranslation()
 
