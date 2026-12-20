@@ -9,7 +9,7 @@ StationPlaylist NVDA add-on provides improved accessibility and usability for St
 ## Contribution requirements
 
 1. The latest available stable version of NVDA at the time of your contributions. Using beta or alpha NVDA builds is useful but not recommended unless contribution states otherwise such as supporting an upcoming NVDA feature.
-2. Latest available SPL suite releases (6.21 as of December 2026)
+2. Latest available SPL suite releases (6.21 as of January 2027)
 3. Windows 11
 4. To package your modifications into an add-on build, you must be using Python 3.13 (64-bit) or later.
 
@@ -97,6 +97,6 @@ For StationPlaylist releases, the add-on supports major releases such as 6.0 and
 * Studio 5.3x: Add-on 17.11 to 22.12 (November 2017-December 2022)
 * Studio 5.40: Add-on 19.11 to 25.05.4 (November 2019-May 2025)
 * Studio 5.50: Add-on 20.11 to 25.06.12 (November 2020-December 2025)
-* Studio 6.0x: Add-on 21.11 to 26.07.14 (November 2021-December 2026)
-* Studio 6.1x: Add-on 24.03 to 26.12.1 (April 2024-December 2026)
-* Studio 6.2x: Add-on 25.11 to 26.12.1 (November 2025-December 2026)
+* Studio 6.0x: Add-on 21.11 to 26.07.15 (November 2021-December 2026)
+* Studio 6.1x: Add-on 24.03 to 27.01 (April 2024-January 2027)
+* Studio 6.2x: Add-on 25.11 to 27.01 (November 2025-January 2027)
