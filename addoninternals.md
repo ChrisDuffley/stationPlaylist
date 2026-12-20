@@ -2,7 +2,7 @@
 
 Author: Joseph Lee
 
-Based on StationPlaylist Add-on for NVDA 26.12
+Based on StationPlaylist Add-on for NVDA 27.01
 
 ## 2021 Preface and notes
 
@@ -127,6 +127,7 @@ Highlights of past major releases and subsequent maintenance releases include:
 * 26.07: Sixth LTS release, command priority for conflicting commands between NVDA and Studio, removed SPL touch mode, StationPlaylist Recorder support. This is the last version to support Studio 6.01 and 32-bit NVDA (2025.3.3 and earlier).
 * 26.08: Fully transitioned to requiring 64-bit NVDA.
 * 26.10: Break notes insertion interface introduced.
+* 27.01: New add-on config data location, Joseph Lee steps down from primary add-on maintainer role.
 
 Throughout this document, you'll get a chance to see how the add-on works, design philosophy and how the add-on is being developed, with glimpses into the past and future. My hope is that this add-on internals document would be a valuable reference for users and developers - for users to see the inner workings of this add-on, and for developers to use this add-on as an example of how an add-on is planned, implemented, tested, released and maintained.
 
