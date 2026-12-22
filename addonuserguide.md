@@ -1,6 +1,6 @@
 # StationPlaylist Add-on User Guide
 
-Revision: December 2026 for StationPlaylist add-on 26.12
+Revision: January 2027 for StationPlaylist add-on 27.01
 
 Author: Christopher Duffley, Marco Steinebach (formerly Joseph Lee)
 
@@ -70,12 +70,13 @@ Unless otherwise noted, this add-on guide will focus primarily on StationPlaylis
 
 StationPlaylist add-on requires the following:
 
-* An evaluation or a registered copy of StationPlaylist Studio 6.10 or later installed on a computer running Windows 10 or 11
-* Optional: an evaluation or registered copy of StationPlaylist Creator and/or StationPlaylist Streamer, version 6.10 or later
-* Optional: an evaluation or registered copy of StationPlaylist Remote Studio
-* Optional: Remote VT client
-* Optional: an evaluation or registered copy of SAM Encoders
-* Optional: AltaCast Winamp plugin (one must copy AltaCast Winamp plugin DLL to Studio's plugins folder for Studio to recognize AltaCast)
+* An evaluation or a registered copy of StationPlaylist suite 6.10 or later running on Windows 10 or 11:
+	* Studio (called local Studio throughout this document)
+	* Remote Studio (6.20 and later; installing both Studio (local) and Remote Studio on the same computer and using them simultaneously is not supported)
+	* Creator (optional)
+	* Streamer (optional; needed if not using encoders from Studio)
+	* Remote VT (voice track) client (optional)
+* Optional: encoders including SAM Encoders (evaluation or registered) or AltaCast Winamp plugin (one must copy AltaCast Winamp plugin DLL to Studio's plugins folder for Studio to recognize AltaCast)
 * NVDA 2026.3.3 or later (some features will require later versions of NVDA)
 
 ## Installing and updating the add-on
@@ -1077,8 +1078,8 @@ Q. Which versions of Studio are supported by which add-on releases?
 * Studio 5.40: Add-on 19.11 to 25.05.4 (November 2019-May 2025)
 * Studio 5.50: Add-on 20.11 to 25.06.12 (November 2020-December 2025)
 * Studio 6.0x: Add-on 21.11 to 26.07.15 (November 2021-December 2026)
-* Studio 6.1x: Add-on 24.03 to 26.12.2 (April 2024-December 2026)
-* Studio 6.2x: Add-on 25.11 to 26.12.2 (November 2025-December 2026)
+* Studio 6.1x: Add-on 24.03 to 27.01 (April 2024-January 2027)
+* Studio 6.2x: Add-on 25.11 to 27.01 (November 2025-January 2027)
 
 Note: the schedule above is subject to change.
 
