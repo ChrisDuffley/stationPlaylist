@@ -1633,7 +1633,7 @@ I'd like to thank StationPlaylist staff for continued collaboration with screen 
 
 Source code notice: to protect copyrights, parts of Studio API has not been documented. Also, source code discussed throughout this series may change as future add-on versions are developed.
 
-Copyrights: StationPlaylist Studio, Track Tool and StationPlaylist Encoders are copyright StationPlaylist.com. NonVisual Desktop Access is copyright NV Access Limited (released under GPL). SAM Encoders is copyright Spatial Audio. Microsoft Windows and Windows API are copyright Microsoft Corporation. Python is copyright Python Software Foundation. StationPlaylist add-on for NVDA is copyright 2011, 2013-2025 Geoff Shang, Joseph Lee, Chris Duffley, and others (released under GPL). Other products mentioned are copyrighted by owners of these products (licenses vary).
+Copyrights: StationPlaylist Studio, Track Tool and StationPlaylist Encoders are copyright StationPlaylist.com. NonVisual Desktop Access is copyright NV Access Limited (released under GPL). SAM Encoders is copyright Spatial Audio. Microsoft Windows and Windows API are copyright Microsoft Corporation. Python is copyright Python Software Foundation. StationPlaylist add-on for NVDA is copyright 2011, 2013-2027 Geoff Shang, Joseph Lee, Chris Duffley, and others (released under GPL). Other products mentioned are copyrighted by owners of these products (licenses vary).
 
 ## References
 
