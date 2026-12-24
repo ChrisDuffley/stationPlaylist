@@ -4,7 +4,7 @@
 
 This add-on package provides improved usage of StationPlaylist Studio and other StationPlaylist apps, as well as providing utilities to control Studio from anywhere. Supported apps include Studio, Remote Studio, Creator, Track Tool, Recorder (SPL and VT), and Streamer, as well as SAM, SPL, and AltaCast encoders.
 
-For more information about the add-on, read the [add-on guide][1]. For a list of changes made between each add-on releases, refer to [changelogs for add-on releases][2] document.
+For more information about the add-on, read the [add-on guide][1]. For a list of changes made between each add-on releases, refer to [changelogs for add-on releases][2] document. For information on the StationPlaylist suite including purchasing information, visit www.stationplaylist.com.
 
 IMPORTANT NOTES:
 
@@ -12,9 +12,9 @@ IMPORTANT NOTES:
 * Some add-on features will be disabled or limited if NVDA is running in secure mode such as in logon screen.
 * For best experience, disable audio ducking mode.
 * While Studio is running, you can save, reload saved settings, or reset add-on settings to defaults by pressing Control+NVDA+C, Control+NVDA+R once, or Control+NVDA+R three times, respectively. This is also applicable to encoder settings - you can save and reset (not reload) encoder settings if using encoders.
-* Many commands will provide speech output while NVDA is in speak on demand mode (NVDA 2024.1 and later).
+* Many commands will provide speech output while NVDA is in speak on demand mode.
 * When refering to Studio, both local (original) Studio and Remote Studio will be assumed. When something is specific to StationPlaylist Studio (original), the term "local Studio" will be used.
-* Installing both Studio (local/original) and Remote Studio on the same computer is not recommended.
+* Installing both Studio (local/original) and Remote Studio on the same computer and using them simultaneously is not recommended.
 * Some add-on keyboard commands will conflict with Studio commands (for example: Control+Alt+End to announce last column (add-on) versus preview ends of tracks (Studio 6.10 and later)).
 
 ## Shortcut keys
