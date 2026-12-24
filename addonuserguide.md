@@ -23,7 +23,7 @@ Notes:
 
 ## What is StationPlaylist Studio
 
-StationPlaylist Studio (oftened shortened to SPL or just Studio) is a radio broadcasting software which assists broadcasters with streaming live or recorded shows over the internet. In addition to live shows, SPL Studio assists a station with playback of songs around the clock, playing jingles at specific times and more.
+StationPlaylist Studio (often shortened to SPL or just Studio) is a radio broadcasting software which assists broadcasters with streaming live or recorded shows over the internet. In addition to live shows, SPL Studio assists a station with playback of songs around the clock, playing jingles at specific times and more.
 
 ## What does the StationPlaylist add-on do
 
@@ -65,6 +65,8 @@ In addition to StationPlaylist Studio, this add-on comes with support for the fo
 Note: to differentiate between StationPlaylist Studio and Remote Studio, the former will be called "local" Studio in most cases throughout this user guide.
 
 Unless otherwise noted, this add-on guide will focus primarily on StationPlaylist (local) Studio. Certain commands will work across Studio and apps listed above, while others are specific to local and Remote Studio, Track Tool, or encoders. See the sections below for details.
+
+Copyright: StationPlaylist suite of apps is copyright StationPlaylist (www.stationplaylist.com).
 
 ## Add-on requirements and versions
 
